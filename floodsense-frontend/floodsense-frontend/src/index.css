@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Space+Mono:wght@400;700&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: hsl(240, 14%, 93%);
+  color: #e75c5c;
+  font-family: 'Syne', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.25; }
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.4; }
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateX(-8px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: #0505e4; }
+::-webkit-scrollbar-thumb { background: #a11076; border-radius: 2px; }
+
+/* Range inputs */
+input[type="range"] { height: 3px; border-radius: 2px; cursor: pointer; }
+input[type="number"], select {
+  outline: none;
+  font-family: 'Space Mono', monospace;
+}
+input[type="number"]:focus, select:focus {
+  border-color: #0088ff !important;
+}
+
+code { font-family: 'Space Mono', monospace; }
